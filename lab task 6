@@ -1,0 +1,208 @@
+##Smart Student Assistant
+print("============================================")
+print("         Smart Student Assistant            ")
+print("============================================")
+
+#Voice Assistant
+import pyttsx3
+
+engine = pyttsx3.init()
+engine.say("Welcome to Smart Student Assistant!")
+engine.runAndWait()
+
+print("=================Display menu============================")
+
+#Display menu
+print("1.Add Study Task")
+print("2.View all task")
+print("3.Search Task")
+print("4.Update Task")
+print("5.Delete Task")
+print("6. Display Current Date and Time")
+print("7. Display Monthly Calendar")
+print("8. Check Pending and Overdue Tasks")
+print("9. Voice Assistant")
+print("10. Desktop Notification")
+print("11. Play Alert Sound")
+print("12. Open Educational Websites")
+print("13. Generate QR Code")
+print("14. File Handling Operations")
+print("15. Exit")
+
+print("==============Enter your choice===============================")
+
+#Enter Your Choice
+choice = input("Enter Your Choice:")
+if choice == '1':
+    print("You selected Add Task")
+elif choice =='2':
+    print("You selected View all task")
+elif choice =='3':
+    print("You selected Search task")
+elif choice =='4':
+    print("You selected update task")
+elif choice =='5':
+    print("You selected delete task")
+elif choice =='6':
+    print("You selected Display Current date and time task")
+elif choice =='7':
+    print("You selected Display Monthly Calendar task")
+elif choice =='8':
+    print("You selected Check Pending and Overdue task")
+elif choice =='9':
+    print("You selected Voice Assistant task")
+elif choice =='10':
+    print("You selected Desktop Notification task")
+elif choice =='11':
+    print("You selected Play Alert Sound task")
+elif choice =='12':
+    print("You selected Open Educational Websites task")
+elif choice =='13':
+    print("You selected Generate QR Code task")
+elif choice =='14':
+    print("You selected File Handling Operations task")
+elif choice =='15':
+    print("You selected Exit task")
+else:
+    print("Invalid Choice")
+
+#Functional Requirements
+
+#Add Task
+print("===================Add Task========================================")
+tasks=[]
+def add_task():
+    
+   name=input("Enter Task name:")
+   date=input("Enter due date:")
+   task = {"Name":name,
+            "date":date}
+   tasks.append(task)
+   print("Task Added Successfully!")
+add_task()
+print("=================View all task=====================================")
+
+#View All tasks
+tasks=[{"name":"Study Python","date":"5/12/2026"},
+       {"name":"Complete SQL","date":"6/12/2026"},
+       {"name":"Practice Java","date":"7/12/2026"}]
+def view_task():
+    if len(tasks)==0:
+       print("No task available")
+    else:
+       for task in tasks:
+         print("Tasks:",task["name"])
+         print("Date:",task["date"])
+view_task()
+print("===================Search task===================================")
+
+#Search task
+tasks=[{"name":"Study Python","date":"5/12/2026"},
+       {"name":"Complete SQL","date":"6/12/2026"},
+       {"name":"Practice Java","date":"7/12/2026"}]
+def search_task():
+    search=input("Enter task name:")
+    found = False
+    for task in tasks:
+        if search.lower() in task["name"].lower():
+          print("Task:", task["name"])
+          print("Date:", task["date"])
+        found = True
+    if found == False:
+        print("Task not found!")
+search_task()
+print("====================Update task==================================")
+
+#Update Task
+tasks=[{"name":"Study Python","date":"5/12/2026"},
+       {"name":"Complete SQL","date":"6/12/2026"},
+       {"name":"Practice Java","date":"7/12/2026"}]
+def update_task():
+    print(tasks)
+
+    n = int(input("Enter task number: "))
+    new_task = input("Enter new task: ")
+    tasks[n-1]["name"] = new_task
+    print("Task updated successfully!")
+
+update_task()
+
+print("====================Delete task==================================")
+
+#Delete Task
+def delete_task():
+    print(tasks)
+    n = int(input("Enter task number to delete: "))
+    tasks.pop(n-1)
+    print("Task deleted successfully!")
+delete_task()
+
+print("======================Display date&time=========================")
+
+#Display date time
+import time as t
+print(t.ctime())
+
+print("====================Monthly Calendar==================================")
+
+#Monthly Calendar
+import calendar as c
+year = int(input("Enter year:"))
+month = int(input("Enter Month:"))
+print(c.month(year,month))
+
+
+print("==============Remainder to complete task===============================")
+
+#Remainder to complete the task(Voice Assistant)
+import pyttsx3
+engine=pyttsx3.init()
+engine.setProperty('rate',120)
+engine.say("Remainder to complete the task within the stipulated time")
+engine.runAndWait()
+
+print("=================Desktop Notification================================")
+
+#Desktop Notification
+from plyer import notification
+notification.notify(
+    title="JAVA",
+    message="Complete the Task assigned for today in JAVA",
+    timeout=10
+    )
+
+
+#Alert Sound
+import winsound
+winsound.Beep(1000,500)
+winsound.MessageBeep()
+
+
+#Educational Websites
+import webbrowser as wb
+print(wb.open_new("http://java.com"))
+print(wb.open_new("http://hacker rank.com"))
+
+#Qr code generator
+import qrcode
+website = "https://hacker rank.com"
+img = qrcode.make(website)
+img.save("myqrcode.png")
+print("Qr code generated Successfully!")
+
+print("========================Exit==============================")
+
+#Exit
+
+def exit_task():
+    print("Thankyou for using Smart Student Assistant")
+    print("Keep Learning and Keep Growing!")
+exit_task()
+
+print("======================================================")
+
+
+
+
+
+
