@@ -1,0 +1,60 @@
+import matplotlib.pyplot as plt
+# student=["Madhu","Krish","Dhivya","Arun","Ram"]
+# marks=[50,60,40,90,85]
+# plt.plot(student,marks)
+# plt.title("Students mark")
+# plt.xlabel("Students")
+# plt.ylabel("Marks")
+# plt.show()
+
+# import matplotlib.pyplot as plt
+# months=["January", "February", "March", "April", "May", "June"]
+# temperature=[34, 27, 16, 35, 38, 34]
+# plt.plot(months, temperature, marker='o')
+# plt.title("Monthly Temperature")
+# plt.xlabel("Months")
+# plt.ylabel("Temperature (°C)")
+# plt.show()
+
+# import matplotlib.pyplot as plt
+# student=["English","Science","Maths","Social","Civics"]
+# marks=[98,79,88,68,54]
+# plt.plot(student,marks)
+# plt.title("Students mark in 5 different subjects")
+# plt.xlabel("student")
+# plt.ylabel("marks")
+# plt.show()
+
+#Bar Plot
+# import matplotlib.pyplot as plt
+# student=["Madhu","Krish","Dhivya","Arun","Ram"]
+# marks=[50,60,40,90,85]
+# plt.bar(student,marks)
+# plt.title("Students mark")
+# plt.xlabel("Students")
+# plt.ylabel("Marks")
+# plt.show()
+
+# import matplotlib.pyplot as plt
+# product=["Chair","Table","Sofa","Studydesk"]
+# percentage=[95,88,76,66]
+# plt.bar(product,percentage)
+# plt.title("Sales of 4 products")
+# plt.xlabel("product")
+# plt.ylabel("percentage")
+# plt.show()
+
+# import matplotlib.pyplot as plt
+# department=["civil","mechanical","EEE","ECE","CSE"]
+# student=[98,78,89,90,88]
+# plt.bar(student,department)
+# plt.title("students in different department")
+# plt.show()
+# plt.xlabel("department")
+# plt.ylabel("student")
+# plt.show()
+
+
+
+
+
