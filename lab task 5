@@ -1,0 +1,125 @@
+##Math module
+import math
+# Display the value of PI
+print("PI:", math.pi)
+# Factorial of 7
+print("Factorial:", math.factorial(7))
+# Square root of 225
+print("Square root:", math.sqrt(225))
+# 3 raised to 4
+print("Power:", math.pow(3, 4))
+# Largest and smallest of two numbers
+a = 10
+b = 20
+print("Largest:", max(a, b))
+print("Smallest:", min(a, b))
+# Floor and ceiling of 8.7
+num = 8.7
+print("Floor:", math.floor(num))
+print("Ceiling:", math.ceil(num))
+# LCM of 12 and 18
+print("LCM:", math.lcm(12, 18))
+# Remainder when 25 is divided by 4
+print("Remainder:", 25 % 4)
+##Random module
+import random
+# Generate a random number
+print("Random number:", random.random())
+# Random integer between 1 and 100
+print("Random integer:", random.randint(1, 100))
+# Generate numbers from 10 to 50 with step 5
+print("Random number:", random.randrange(10, 51, 5))
+# Select a random name from five students
+students = ["Arun", "Bala", "Divya", "Kavi", "Ravi"]
+print("Random student:", random.choice(students))
+# Dice simulator
+dice = random.randint(1, 6)
+print("Dice:", dice)
+# Generate a six-digit OTP
+otp = random.randint(100000, 999999)
+print("OTP:", otp)
+##Time module
+import time
+# Display current date and time
+print("Current date and time:", time.ctime())
+# Display only the current year
+print("Year:", time.localtime().tm_year)
+# Display hours, minutes and seconds
+current_time = time.localtime()
+print("Hours:", current_time.tm_hour)
+print("Minutes:", current_time.tm_min)
+print("Seconds:", current_time.tm_sec)
+# Display date in DD-MM-YYYY format
+print("Date:", time.strftime("%d-%m-%Y"))
+# Print Welcome and wait 5 seconds
+print("Welcome")
+time.sleep(5)
+print("Python")
+##pywhatkit module
+import pywhatkit
+# Search for Python tutorials on Google
+pywhatkit.search("Python tutorials")
+# Play a Python tutorial on YouTube
+pywhatkit.playonyt("Python tutorial for beginners")
+# Display information about Python
+pywhatkit.info("Python programming language")
+# Send a WhatsApp message
+pywhatkit.sendwhatmsg_instantly(
+    "+91XXXXXXXXXX",
+    "Hello! This is a test message."
+)
+# Display WhatsApp message history
+pywhatkit.showHistory()
+##date time module
+import datetime
+# Display current date and time
+now = datetime.datetime.now()
+print("Current date and time:", now)
+# Display only the date
+print("Date:", now.date())
+# Display date in DD-MM-YY format
+print("Formatted date:", now.strftime("%d-%m-%y"))
+# Display time in HH:MM:SS format
+print("Current time:", now.strftime("%H:%M:%S"))
+# Display weekday number
+print("Weekday number:", now.weekday())
+# Display current microsecond
+print("Microsecond:", now.microsecond)
+##calendar module
+import calendar
+# Display calendar for 2027
+print(calendar.calendar(2027))
+# Display calendar for December 2026
+print(calendar.month(2026, 12))
+# Check whether 2028 is a leap year
+print("Leap year:", calendar.isleap(2028))
+# Display the name of the 5th month
+print("Month name:", calendar.month_name[5])
+# Number of days in February 2028
+print("Days in February:", calendar.monthrange(2028, 2)[1])
+# Number of leap days between 2020 and 2030
+print("Leap days:", calendar.leapdays(2020, 2030))
+##web browser module
+import webbrowser
+# Open Google
+webbrowser.open("https://www.google.com")
+# Open HackerRank in a new browser window
+webbrowser.open_new("https://www.hackerrank.com")
+# Open GitHub in a new tab
+webbrowser.open_new_tab("https://github.com")
+##Random otp generator
+import random
+otp = random.randint(100000, 999999)
+print("Your OTP is:", otp)
+##student birthday calendar
+import calendar
+# Student details
+name = "Divya"
+birth_month = 9
+birth_year = 2000
+birth_day = 27
+# Display birthday details
+print("Student Name:", name)
+print("Birthday:", birth_day, "-", birth_month, "-", birth_year)
+# Display birthday month calendar
+print(calendar.month(birth_year, birth_month))
