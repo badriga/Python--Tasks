@@ -1,0 +1,137 @@
+expenses = []
+budget = 0
+
+while True:
+
+    print("\n===== SMART EXPENSE TRACKER =====")
+    print("1. Set Monthly Budget")
+    print("2. Add Expense")
+    print("3. View Expenses")
+    print("4. View Total Expenses")
+    print("5. Check Remaining Budget")
+    print("6. Search Expense")
+    print("7. Delete Expense")
+    print("8. Save Expenses")
+    print("9. Exit")
+
+    choice = input("\nEnter your choice: ")
+
+    # Set Monthly Budget
+    if choice == "1":
+        budget = float(input("Enter your monthly budget: "))
+        print("Monthly budget set successfully!")
+
+    # Add Expense
+    elif choice == "2":
+        name = input("Enter expense name: ")
+        amount = float(input("Enter amount: "))
+        category = input("Enter category: ")
+        date = input("Enter date (DD-MM-YYYY): ")
+
+        expense = {
+            "name": name,
+            "amount": amount,
+            "category": category,
+            "date": date
+        }
+
+        expenses.append(expense)
+        print("Expense added successfully!")
+
+    # View Expenses
+    elif choice == "3":
+        if len(expenses) == 0:
+            print("No expenses found.")
+
+        else:
+            print("\n----- EXPENSE DETAILS -----")
+
+            for expense in expenses:
+                print("Name:", expense["name"])
+                print("Amount: Rs.", expense["amount"])
+                print("Category:", expense["category"])
+                print("Date:", expense["date"])
+                print("----------------------")
+
+    # Total Expenses
+    elif choice == "4":
+        total = 0
+
+        for expense in expenses:
+            total += expense["amount"]
+
+        print("Total Expenses: Rs.", total)
+
+    # Remaining Budget
+    elif choice == "5":
+        total = 0
+
+        for expense in expenses:
+            total += expense["amount"]
+
+        remaining = budget - total
+
+        print("Monthly Budget: Rs.", budget)
+        print("Total Spent: Rs.", total)
+        print("Remaining Budget: Rs.", remaining)
+
+        if remaining < 0:
+            print("Warning! You have exceeded your budget.")
+
+        else:
+            print("You are within your budget!")
+
+    # Search Expense
+    elif choice == "6":
+        search = input("Enter expense name to search: ")
+        found = False
+
+        for expense in expenses:
+            if expense["name"].lower() == search.lower():
+                print("Expense Found!")
+                print(expense)
+                found = True
+
+        if found == False:
+            print("Expense not found.")
+
+    # Delete Expense
+    elif choice == "7":
+        delete_name = input("Enter expense name to delete: ")
+        found = False
+
+        for expense in expenses:
+            if expense["name"].lower() == delete_name.lower():
+                expenses.remove(expense)
+                print("Expense deleted successfully!")
+                found = True
+                break
+
+        if found == False:
+            print("Expense not found.")
+
+    # Save Expenses
+    elif choice == "8":
+        file = open("expenses.txt", "w")
+
+        file.write("SMART EXPENSE TRACKER\n")
+        file.write("Monthly Budget: " + str(budget) + "\n")
+
+        for expense in expenses:
+            file.write(
+                expense["name"] + "," +
+                str(expense["amount"]) + "," +
+                expense["category"] + "," +
+                expense["date"] + "\n"
+            )
+
+        file.close()
+        print("Expenses saved successfully!")
+
+    # Exit
+    elif choice == "9":
+        print("Thank you for using Smart Expense Tracker!")
+        break
+
+    else:
+        print("Invalid choice! Please try again.")
