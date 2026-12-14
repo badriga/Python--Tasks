@@ -54,6 +54,125 @@ import matplotlib.pyplot as plt
 # plt.ylabel("student")
 # plt.show()
 
+#Scatter plot
+# import matplotlib.pyplot as plt
+# x = [2, 4, 6, 8, 10]
+# y = [10, 20, 30, 40, 50]
+# plt.scatter(x, y,color='red')
+# plt.title("Scatter Plot")
+# plt.xlabel("x")
+# plt.ylabel("y")
+# plt.show()
+
+# import matplotlib.pyplot as plt
+# studyhours=[4,6,7,8]
+# exammarks=[67,88,95,100]
+# plt.scatter(studyhours,exammarks,color='violet')
+# plt.xlabel('Study hours')
+# plt.ylabel('Exam marks')
+# plt.title("studyhours and exam marks")
+# plt.xlabel("studyhours")
+# plt.ylabel("exammarks")
+# plt.show()
+
+# import matplotlib.pyplot as plt
+# x = [2, 4, 6, 8, 10]
+# y = [10, 20, 30, 40, 50]
+# plt.scatter(x, y,color='green')
+# plt.title("Scatter Plot")
+# plt.xlabel("x")
+# plt.ylabel("y")
+# plt.show()
+
+#Histogram
+# import matplotlib.pyplot as plt
+# marks=[98,58,67,87,78,32,34,45,56,89]
+# plt.hist(marks,bins=20)
+# plt.title("Histogram of Marks")
+# plt.xlabel("student")
+# plt.ylabel("marks")
+# plt.show()
+
+# import matplotlib.pyplot as plt
+# age=[12,23,34,45,56,67,78,90,85,70]
+# plt.hist(age,bins=50)
+# plt.title("Histogram of age")
+# plt.xlabel("Age")
+# plt.ylabel("Frequency")
+# plt.show()
+
+# import matplotlib.pyplot as plt
+# student=[34,45,56,67,78,89,98]
+# plt.hist(student,bins=5)
+# plt.title("Histogram of student grades")
+# plt.xlabel("student")
+# plt.ylabel("marks")
+# plt.show()
+
+#Scipy
+# import scipy as sp
+# from scipy import constants
+# print("speed of light",constants.speed_of_light)
+# print("Gravity",constants.g)
+# print("Gravitational constant",constants.gravitational_constant)
+# print("pi",constants.pi)
+
+#statistical operation
+#mean value
+# from scipy import stats
+# marks = [50, 60, 70, 80, 90]
+# print("mean:",stats.tmean(marks))
+# numbers = [10, 20, 20, 30, 40, 20, 50]
+# print("mode:",stats.mode(numbers))
+
+# from scipy import stats
+# marks = [50, 60, 70, 80, 90, 100,67,78,83,34]
+# print("mode:",stats.mode(marks))
+# print("mean:",stats.tmean(marks))
+
+#Optimization
+#find the minimum value of the function:
+# from scipy.optimize import minimize
+# def f(x):
+#     return x**2+5*x+6
+# result = minimize(f, x0=0)
+# print("Minimum value of x:", result.x[0])
+# print("Minimum point:", result.x)
+
+# from scipy.optimize import minimize
+# def f(x):
+#     return x**2-4*x+4
+# result=minimize(f,x0=0)
+# print("minimum value of x: ",result.x[0])
+# print("minimum value of function: ",result.fun)
+
+# from scipy.optimize import minimize
+# def f(x):
+#     return x**2+6*x+8
+# result=minimize(f,x0=0)
+# print("minimum value of x: ",result.x[0])
+# print("minimum value of function: ",result.fun)
+
+#Turtle graphics
+#A.Basic shapes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
