@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 # plt.show()
 
 # import matplotlib.pyplot as plt
-# months=["January", "February", "March", "April", "May", "June"]
+# months=["January","February","March","April","May","June"]
 # temperature=[34, 27, 16, 35, 38, 34]
 # plt.plot(months, temperature, marker='o')
 # plt.title("Monthly Temperature")
@@ -56,8 +56,8 @@ import matplotlib.pyplot as plt
 
 #Scatter plot
 # import matplotlib.pyplot as plt
-# x = [2, 4, 6, 8, 10]
-# y = [10, 20, 30, 40, 50]
+# x = [2,4,6,8,10]
+# y = [10,20,30,40,50]
 # plt.scatter(x, y,color='red')
 # plt.title("Scatter Plot")
 # plt.xlabel("x")
@@ -76,8 +76,8 @@ import matplotlib.pyplot as plt
 # plt.show()
 
 # import matplotlib.pyplot as plt
-# x = [2, 4, 6, 8, 10]
-# y = [10, 20, 30, 40, 50]
+# x = [2,4,6,8,10]
+# y = [10,20,30,40,50]
 # plt.scatter(x, y,color='green')
 # plt.title("Scatter Plot")
 # plt.xlabel("x")
@@ -120,9 +120,9 @@ import matplotlib.pyplot as plt
 #statistical operation
 #mean value
 # from scipy import stats
-# marks = [50, 60, 70, 80, 90]
+# marks = [50,60,70,80,90]
 # print("mean:",stats.tmean(marks))
-# numbers = [10, 20, 20, 30, 40, 20, 50]
+# numbers = [10,20,20,30,40,20,50]
 # print("mode:",stats.mode(numbers))
 
 # from scipy import stats
@@ -244,7 +244,7 @@ import turtle
 # flower using circle
 # import turtle
 # t=turtle.Turtle()
-# colors = ["red", "orange", "yellow", "green", "blue", "purple"]
+# colors = ["red","orange","yellow","green","blue","purple"]
 # for c in colors:
 #     t.color(c)
 #     t.circle(50)
