@@ -1,0 +1,143 @@
+ #File Handling
+# f=open("welcome.txt","w")
+# f.write("Welcome to Python Programming\n")
+# print("created")
+# f.close()
+# #create file
+# f=open("student.txt","w")
+# f.write("student name-Ayesha\n")
+# f.write("Department-Software Engineer\n")
+# f.write("Age-25\n")
+# f.write("Mark-90")
+# print("created")
+# f.close()
+# #read file
+# f=open("student.txt","r")
+# data = f.readlines()
+# print(data)
+# f.close()
+# #append ph.no
+# f=open("student.txt","a")
+# f.write("\n ph.no:9878886845")
+# f=open("student.txt","r")
+# data = f.readlines()
+# print(data)
+# f.close()
+#
+# #check through os
+#
+# import os
+# print(os.path.exists("student.txt"))
+#
+# #delete
+# # import os
+# # file="student.txt"
+# # if os.path.exists(file):
+# #     os.remove(file)
+# #     print("file deleted successfully")
+# # else:
+# #     print("file not exist")
+# #read a file using for loop
+# f=open("student.txt","r")
+# for line in f:
+#     print(line.strip())
+# f.close()
+# #with open()
+# with open("student.txt","w") as f:
+#     f.write("I love programming\n"
+#             "Python,Java\n"
+#             "Currently learning python\n")
+# with open("student.txt","r") as f:
+#     print(f.read())
+# #File Handling
+# #no.of characters
+# with open("student.txt","r") as f:
+#     a=f.read()
+#     b=a.strip()
+# print("Total:",len(a))
+# #no.of words
+# with open("student.txt","r") as f:
+#     a=f.read()
+#     b=a.split()
+# print("Total:",len(b))
+# #no.of lines
+# count=0
+# with open("student.txt","r") as f:
+#     for line in f:
+#         count+=1
+#         print(count)
+# #how many times letter a appears
+# with open("student.txt","r") as f:
+#     for line in f:
+#         for char in line:
+#             if char == "a":
+#                 count+=1
+# print(count)
+# #file having 5 student names
+# f=open("student names.txt","w")
+# f.write("student 1-Arun\n")
+# f.write("student 2-madhu\n")
+# f.write("student 3-harini\n")
+# f.write("student 4-krish\n")
+# f.write("student 5-krithi\n")
+# f.close()
+# f = open("student names.txt", "r")
+# for name in f:
+#     print(name.strip())
+#
+# #display only lines containing word python
+# f=open("student.txt","r")
+# for line in f:
+#     if "python"in line:
+#         print(line.strip())
+# f.close()
+#
+# #Exception Handling
+# #value error
+# a=int(input("enter the number"))
+# print(a)
+
+# #zero division error
+# a=int(input("enter a number:"))
+# b=int(input("enter another number:"))
+# if a%b==0 and b%a==0:
+#     print("a and b are equal")
+# else:
+#     print("a and b are not equal")
+
+# #type error
+# a = 90
+# b = "python"
+# print(a + b)
+#Index error
+# a=[2,4,6,8,10]
+# print(a[10])
+#Key error
+# a={"Name":"Dhivya","Course":"Civil Engineer"}
+# print(a["Age"])
+#Raise
+# age=int(input("enter age:"))
+# if age<18:
+#     raise ValueError ("Cant register")
+# else:
+#     print("Registered")
+#Exception Handling-logic
+#value error and zero division error
+# a=int("hello world")
+# except ValueError:
+#       print("Invalid input")
+# except ZeroDivisionError:
+#       print("Not Allowed")
+#       
+
+
+
+
+
+
+
+
+
+
+
+
